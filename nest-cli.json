@@ -3,6 +3,9 @@
   "collection": "@nestjs/schematics",
   "sourceRoot": "src",
   "compilerOptions": {
-    "deleteOutDir": true
+    "builder": "swc",
+    "deleteOutDir": true,
+    "assets": ["generated/**/*"],
+    "watchAssets": true
   }
 }
